@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#061c2a">
+  <title>DRINK-WATER-LOADER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page loader-window">
+    <div class="ocean-scene" aria-hidden="true">
+      <div class="sky-light"></div>
+      <div class="distant-horizon"></div>
+      <div class="water-surface"></div>
+      <div class="water-depth"></div>
+      <svg class="ocean-contour contour-a" viewBox="0 0 1600 260" preserveAspectRatio="none">
+        <path d="M0 105 C180 35 300 180 480 112 S780 40 960 112 1300 178 1600 82"/>
+        <path d="M0 145 C210 80 310 210 520 145 S830 85 1040 142 1360 210 1600 126"/>
+      </svg>
+      <svg class="ocean-contour contour-b" viewBox="0 0 1600 260" preserveAspectRatio="none">
+        <path d="M0 90 C190 155 330 20 520 95 S850 170 1050 95 1370 22 1600 105"/>
+      </svg>
+      <div class="light-shaft"></div>
+    </div>
+
+    <section class="content" aria-live="polite">
+      <div class="intro">
+        <div class="brand brand-center" aria-hidden="true">
+          <span class="brand-symbol"><i></i><i></i><i></i></span>
+          <span class="brand-name">DRINK-WATER-<span>LOADER</span></span>
+        </div>
+        <p class="description" id="status-description">Nous préparons votre environnement Cela commence dans un instant</p>
+      </div>
+
+      <div class="progress-panel">
+        <div class="progress-heading">
+          <span id="progress-label">CHARGEMENT</span>
+          <strong id="progress-number">0<span>%</span></strong>
+        </div>
+        <div class="progress-track" id="progress-track" role="progressbar" aria-label="Progression du chargement" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <div class="progress-foot">
+          <span class="status-text"><span id="status-detail">Initialisation en cours...</span></span>
+          <span id="progress-fraction">0 / 100</span>
+        </div>
+      </div>
+
+      <p class="reassurance">Installez-vous, on s'occupe du reste</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
+
+

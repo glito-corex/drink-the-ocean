@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Permissions du loader (fenêtre main)",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}
